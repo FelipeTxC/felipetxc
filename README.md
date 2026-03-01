@@ -1,8 +1,12 @@
 <h1>Olá, sou Felipe! <br/><a href="https://www.linkedin.com/in/felipe-carvalho-830899158/">Cybersecurity Professional</a></h1>
 
-Analista de Cibersegurança com base sólida em Infraestrutura de TI, atuando em ambientes críticos e de alta disponibilidade. Nos últimos anos, direcionei minha carreira para Segurança da Informação, com foco em IAM, monitoramento e correlação de eventos (conceitos de SIEM), análise de logs e resposta a incidentes, além de hardening e apoio a auditorias e conformidade. 
+Analista de Segurança da Informação com base sólida em Infraestrutura de TI, atuando na interseção entre segurança, operação e governança. Tenho experiência em ambientes críticos e de alta disponibilidade, com foco em fortalecer controles e aumentar a resiliência operacional.
 
-Tenho experiência prática com Linux e Windows, virtualização, storage, redes e firewalls, e forte vivência em backup e disaster recovery com ênfase em resiliência e proteção contra ransomware. Busco oportunidades na área de cibersegurança para fortalecer controles, reduzir riscos e apoiar a governança, alinhado a NIST, ISO 27001, ITIL, OWASP, MITRE ATT&CK e LGPD.
+Minha atuação inclui IAM (Gestão de Identidades e Acessos) com aplicação de least privilege e boas práticas de acesso, hardening e gestão de vulnerabilidades, além de investigação e resposta a incidentes, apoiada por análise de logs e correlação de eventos (conceitos de SIEM). Também tenho vivência com Windows e Linux, virtualização e redes/firewalls, sempre buscando reduzir superfície de ataque e padronizar processos.
+
+Um dos pilares do meu perfil é resiliência: já atuei com rotinas e governança, backup corporativo e suporte a continuidade (BCP/DR), com visão prática de disponibilidade e recuperação, especialmente em cenários de risco como ransomware.
+
+Tenho formação em ADS, especialização em Cibersegurança e Governança de Dados, e base em frameworks e boas práticas como NIST, ISO 27001, ITIL, OWASP, MITRE ATT&CK, CIS Control e LGPD. Meu objetivo é contribuir com times e projetos onde segurança precise ser mensurável, aplicável e alinhada ao negócio.
 
 <!--
 **felipetxc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
