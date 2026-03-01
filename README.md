@@ -1,7 +1,11 @@
-## Hi there 👋
+<h1>Olá, sou Felipe! <br/><a href="https://www.linkedin.com/in/felipe-carvalho-830899158/">Cybersecurity Professional</a>
+
+Analista de Cibersegurança com base sólida em Infraestrutura de TI, atuando em ambientes críticos e de alta disponibilidade. Nos últimos anos, direcionei minha carreira para Segurança da Informação, com foco em IAM, monitoramento e correlação de eventos (conceitos de SIEM), análise de logs e resposta a incidentes, além de hardening e apoio a auditorias e conformidade. 
+
+Tenho experiência prática com Linux e Windows, virtualização, storage, redes e firewalls, e forte vivência em backup e disaster recovery com ênfase em resiliência e proteção contra ransomware. Busco oportunidades na área de cibersegurança para fortalecer controles, reduzir riscos e apoiar a governança, alinhado a NIST, ISO 27001, ITIL, OWASP, MITRE ATT&CK e LGPD.
 
 <!--
-**FelipeTxC/felipetxc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**felipetxc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
