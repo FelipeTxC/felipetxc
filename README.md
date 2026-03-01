@@ -1,4 +1,4 @@
-<h1>Olá, sou Felipe! <br/><a href="https://www.linkedin.com/in/felipe-carvalho-830899158/">Cybersecurity Professional</a>
+<h1>Olá, sou Felipe! <br/><a href="https://www.linkedin.com/in/felipe-carvalho-830899158/">Cybersecurity Professional</a></h1>
 
 Analista de Cibersegurança com base sólida em Infraestrutura de TI, atuando em ambientes críticos e de alta disponibilidade. Nos últimos anos, direcionei minha carreira para Segurança da Informação, com foco em IAM, monitoramento e correlação de eventos (conceitos de SIEM), análise de logs e resposta a incidentes, além de hardening e apoio a auditorias e conformidade. 
 
